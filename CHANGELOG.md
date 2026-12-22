@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.0.1](https://github.com/nlemoine/wp-cli-move/compare/1.0.0...1.0.1) (2026-12-22)
+
+
+### Miscellaneous Chores
+
+* list every synced content in the composer description ([76f0c11](https://github.com/nlemoine/wp-cli-move/commit/76f0c11ced3f623a4e4c1d891bde8884e19aa568))
+
 ## [1.0.0](https://github.com/nlemoine/wp-cli-move/compare/0.2.0...1.0.0) (2026-12-10)
 
 
